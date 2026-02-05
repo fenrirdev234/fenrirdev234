@@ -12,8 +12,6 @@ I'm currently on the look out for a role in web development, ideally **Frontend 
 
 - 👨‍💻 All of my projects are available at **[My Portfolio](https://coffeeciro.vercel.app)**
 
-- 📫 How to reach me **ciroalejandro1@gmail.com**
-
 - ⚡ Fun fact **Outside of the office, you can find me mentoring other developers who are just starting out, experimenting with interfaces, working out, or reading a good book (always looking for recommendations).**
   
 [comment]: <> (- 👯 I’m looking to collaborate on **OpenSource Projects**)
