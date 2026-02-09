@@ -4,15 +4,13 @@
 
 ## 🙋‍♂️ About Me
 
-I'm currently on the look out for a role in web development, ideally **Frontend developer**(with **React** or **Vue**)  or **Full stack developer(with **Express** or **Django**)**. I'd especially love to work at a startup on a tight knit team where I can make an impact quickly. If you're hiring, let's chat!
+Hi! I'm Ciro, a web developer with experience designing and developing software applications. I have built applications using React, Next, Vue, Astro on the frontend and Node, Python, and Express on the backend. I'm also interested in learning Go.
 
 - 🌎 I am interested in **remote job** or **relocation**, the time zone does not represent any problem for me.
 
 - 🌱I’m learning **Python, Django & Go** at the moment.
 
 - 👨‍💻 All of my projects are available at **[My Portfolio](https://coffeeciro.vercel.app)**
-
-- ⚡ Fun fact **Outside of the office, you can find me mentoring other developers who are just starting out, experimenting with interfaces, working out, or reading a good book (always looking for recommendations).**
   
 [comment]: <> (- 👯 I’m looking to collaborate on **OpenSource Projects**)
 
@@ -29,16 +27,16 @@ React / React Native / Next.js / Remix / Preact
 Redux / Jotai / Recoil / Zustand / Vuex / Pinia
 </li>
 <li>  
-Vue.js / Nuxt / Vuetify
+Vue.js / Nuxt
 </li>
 <li>  
- Astro / Svelte / SvelteKit / Ionic
+ Astro / Svelte / SvelteKit
 </li>
 <li>  
 CSS3 / CSS preprocessors (Sass, Less)/ PostCSS
 </li>
 <li>  
- Bootstrap / Tailwind CSS / Ant Design / Material UI / Materialize / Semantic UI / Chakra UI
+ Bootstrap / Tailwind CSS / Ant Design / Material UI
 </li>
 <li>  
  Framer motion / Three.js
@@ -51,7 +49,10 @@ CSS3 / CSS preprocessors (Sass, Less)/ PostCSS
 Manual testing / Automation Testing / Integration Testing / End 2 End Testing / Visual Testing / UI Testing
 </li>
 <li>  
-Jest / Cypress / Testing Library / Playwright / Vitest / Storybook / Chromatic
+ Jest / Cypress / Testing Library / Playwright / Vitest / Storybook
+</li>
+<li>  
+  Framer motion / Three.js
 </li>
 </ul>
 
@@ -61,7 +62,7 @@ Jest / Cypress / Testing Library / Playwright / Vitest / Storybook / Chromatic
 Node.js / Express.js / Python / Django 
 </li>
 <li>  
-PostgreSQL / MySQL / SQLite / mongoDB / Mongoose
+PostgreSQL / MySQL / SQLite / mongoDB / Redis
 </li>
 <li>  
 GraphQL
