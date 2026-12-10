@@ -8,7 +8,7 @@ Hi! I'm Ciro, a web developer with experience designing and developing software 
 
 **[My Portfolio](https://coffeeciro.vercel.app)** · **[Linkedin](https://www.linkedin.com/in/ciro-sira-coffee-dev/)**
 
-### Skill:
+### Stack:
 ---
 
 | Area | Tools |
