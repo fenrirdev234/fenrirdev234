@@ -15,59 +15,13 @@ Hi! I'm Ciro, a web developer with experience designing and developing software 
 [comment]: <> (- 👯 I’m looking to collaborate on **OpenSource Projects**)
 
 ### Skill:
-#### Front end:
-<ul>
-<li>  
- Html / Javascript / Typescript
-</li> 
-<li>  
-React / React Native / Next.js / Remix / Preact
-</li>
-<li>  
-Redux / Jotai / Recoil / Zustand / Vuex / Pinia
-</li>
-<li>  
-Vue.js / Nuxt
-</li>
-<li>  
- Astro / Svelte / SvelteKit
-</li>
-<li>  
-CSS3 / CSS preprocessors (Sass, Less)/ PostCSS
-</li>
-<li>  
- Bootstrap / Tailwind CSS / Ant Design / Material UI
-</li>
-<li>  
- Framer motion / Three.js
-</li>
-</ul>
 
-#### Testing:
-<ul>
-<li>
-Manual testing / Automation Testing / Integration Testing / End 2 End Testing / Visual Testing / UI Testing
-</li>
-<li>  
- Jest / Cypress / Testing Library / Playwright / Vitest / Storybook
-</li>
-<li>  
-  Framer motion / Three.js
-</li>
-</ul>
+**Programming Languages:** JavaScript (ES6+), TypeScript, Python, Go / Golang, SQL, GraphQL, HTML / HTML5, CSS / CSS3.
+**Frameworks & Libraries:** React / React.js, Next.js, Vue / Vue.js, Svelte, Astro, React Native, Node.js, Express.js, NestJS, Hono, FastAPI, Django, Redux, Tailwind CSS, Framer Motion, Three.js.
+**Testing:** Jest, Vitest, Cypress, Playwright, Storybook, Unit Testing, Integration Testing, End-to-End (E2E) Testing.
+**DevOps & Infrastructure:** AWS (Amazon Web Services: EC2, S3, Lambda, API Gateway, RDS, ElastiCache), Docker, CI/CD, GitHub Actions, PostgreSQL, MongoDB, Redis, Firebase, Neo4j, gRPC, OpenTelemetry, k6, Prometheus, Grafana.
 
-#### Back end:
-<ul>
-<li>  
-Node.js / Express.js / Python / Django 
-</li>
-<li>  
-PostgreSQL / MySQL / SQLite / mongoDB / Redis
-</li>
-<li>  
-GraphQL
-</li>
-</ul>
+
 
 <!---
 <a href = "https://ko-fi.com/Z8Z6BQAB9"><img src="https://ko-fi.com/img/githubbutton_sm.svg"/></a>
